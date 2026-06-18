@@ -1,0 +1,747 @@
+
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+
+<title>Best Study Notes PDF Unlock</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial,sans-serif;
+-webkit-tap-highlight-color: transparent;
+}
+
+body{
+background:#f4f7fb;
+padding:15px;
+display: flex;
+align-items: center;
+justify-content: center;
+min-height: 100vh;
+}
+
+.container{
+width:100%;
+max-width:600px;
+margin:auto;
+background:#fff;
+padding:20px;
+border-radius:16px;
+box-shadow:0 8px 24px rgba(0,0,0,.08);
+}
+
+h1{
+text-align:center;
+color:#000; /* गहरा काला */
+font-weight:700;
+font-size: 22px;
+margin-bottom:20px;
+line-height: 1.3;
+}
+
+h2{
+color:#000; /* गहरा काला */
+font-weight:700;
+font-size: 16px;
+margin-bottom:12px;
+line-height: 1.4;
+}
+
+.progress{
+height:10px;
+background:#e0e0e0;
+border-radius:50px;
+overflow:hidden;
+margin-bottom:20px;
+}
+
+.progress-bar{
+height:100%;
+width:33%;
+background:linear-gradient(90deg,#ff9800,#ff5722);
+transition:.5s ease-in-out;
+}
+
+.step{
+margin-top:15px;
+padding:15px;
+background:#fafafa;
+border:1px solid #eee;
+border-radius:12px;
+}
+
+.locked{
+opacity:.45;
+pointer-events:none;
+}
+
+.info{
+font-size:12px; /* संदेशों का साइज़ छोटा किया गया */
+line-height:1.6;
+color:#000; /* गहरा काला */
+font-weight:700;
+margin-top:12px;
+word-wrap: break-word;
+}
+
+.verify{
+color:#ff9800;
+font-weight:700;
+margin-top:10px;
+font-size: 12.5px; /* संदेशों का साइज़ छोटा किया गया */
+}
+
+.done{
+color:#28a745;
+font-weight:700;
+margin-top:10px;
+font-size: 12.5px; /* संदेशों का साइज़ छोटा किया गया */
+}
+
+.warning{
+color:#e91e63;
+font-weight:700;
+margin-top:10px;
+font-size: 12.5px; /* संदेशों का साइज़ छोटा किया गया */
+}
+
+.success-box{
+background:#e8fff0;
+border:1px solid #28a745;
+padding:10px;
+border-radius:10px;
+margin-top:12px;
+color:#28a745;
+font-weight:700;
+font-size: 12.5px; /* संदेशों का साइज़ छोटा किया गया */
+text-align: center;
+}
+
+button{
+border:none;
+padding:14px 20px;
+border-radius:10px;
+cursor:pointer;
+font-size:15px;
+font-weight:700;
+width: 100%;
+display: flex;
+align-items: center;
+justify-content: center;
+transition:.2s ease;
+min-height: 48px;
+}
+
+button:hover{
+transform:translateY(-2px);
+}
+
+button:active{
+transform:scale(.98);
+}
+
+.support-btn{
+background:#ff0000;
+color:#fff;
+}
+
+.watch-btn{
+background:#9c27b0;
+color:#fff;
+}
+
+.pdf-btn{
+display:flex;
+align-items: center;
+justify-content: center;
+background:#ff9800;
+color:#fff;
+text-decoration:none;
+padding:14px 20px;
+border-radius:10px;
+font-weight:700;
+font-size: 15px;
+width: 100%;
+min-height: 48px;
+text-align: center;
+transition: .2s ease;
+}
+
+.pdf-btn:active{
+transform: scale(.98);
+}
+
+.btn-arrow{
+display:inline-block;
+margin-right:8px;
+animation:arrowMove 1s infinite;
+}
+
+@keyframes arrowMove{
+0%{transform:translateX(0);}
+50%{transform:translateX(4px);}
+100%{transform:translateX(0);}
+}
+
+.timer-box{
+text-align:center;
+margin-top:15px;
+}
+
+.timer{
+width:130px;
+height:130px;
+margin:10px auto;
+border-radius:50%;
+display:flex;
+align-items:center;
+justify-content:center;
+font-size:28px;
+font-weight:700;
+color:#fff;
+background:linear-gradient(135deg,#ff5722,#ff9800);
+box-shadow:0 0 20px rgba(255,87,34,.35);
+animation:pulse 2s infinite;
+}
+
+@keyframes pulse{
+0%{transform:scale(1);}
+50%{transform:scale(1.03);}
+100%{transform:scale(1);}
+}
+
+.remaining{
+font-size:14px;
+font-weight:700;
+color:#ff5722;
+margin-top:10px;
+text-align:center;
+}
+
+@media(max-width:360px){
+body{
+padding: 10px;
+}
+
+.container{
+padding:15px;
+border-radius:12px;
+}
+
+h1{
+font-size:19px;
+}
+
+h2{
+font-size:14px;
+}
+
+.timer{
+width:110px;
+height:110px;
+font-size:24px;
+}
+
+button, .pdf-btn{
+font-size:14px;
+padding:12px 15px;
+}
+}
+
+</style>
+</head>
+<body>
+
+<div class="container">
+
+<h1>🎁 Best Study Notes PDF Unlock</h1>
+
+<div class="progress">
+<div class="progress-bar" id="progressBar"></div>
+</div>
+
+<div class="step" id="step1">
+
+<h2>📢 STEP 1 : Channel Support Verification</h2>
+
+<button
+class="support-btn"
+onclick="startSupportVerification()">
+
+<span class="btn-arrow">➜</span>
+💝 Show Love & Support
+</button>
+
+<div class="info">
+
+🙏 💝 Show Love & Support par click kare, ▶️ Channel ko Subscribe kare 🔔, Video ko Like kare 👍, Comment kare 💬 aur phir Verification Complete karne ke liye is page par wapas aaye 🔄.
+
+<br><br>
+
+📢⚠️ Verification Complete karne ke liye Subscribe 🔔 Like 👍 aur Comment 💬 karna zaroori hai nahi to ❌ Verification Complete nahi hoga.
+
+</div>
+
+<div id="supportStatus"></div>
+<div class="remaining" id="supportRemaining"></div>
+
+</div>
+
+<div class="step locked" id="step2">
+
+<h2>🎥 STEP 2 : Watch Video Verification</h2>
+
+<button
+class="watch-btn"
+onclick="watchVideo()">
+
+<span class="btn-arrow">➜</span>
+Watch Video
+
+</button>
+
+<div class="info">
+
+👉 Watch Now par click karke video ko 15 minute tak watch kijiye aur uske baad hi is page par wapas aayein. Agar aap 15 minute poore hone se pehle wapas aa gaye, to timer ruk jayega.
+
+👉 Agar timer 0 ho jaye, to ek baar Watch Now par click karke phir is page par wapas aa jaayein.</div>
+
+<div id="watchStatus"></div>
+
+<div class="timer-box">
+<div class="timer" id="timer">15:00</div>
+</div>
+
+<div class="remaining" id="watchRemaining"></div>
+
+<button
+id="doneBtn"
+onclick="unlockPDF()"
+style="
+display:none;
+margin-top:15px;
+background:#28a745;
+color:#fff;
+">
+
+✅ DONE
+
+</button>
+
+</div>
+
+<div class="step locked" id="step3">
+
+<h2>🎁 STEP 3 : PDF Download</h2>
+
+<a
+href="https://drive.google.com/file/d/1QdrgtTq012t5IvGUnBzndElG1X1QeQox/view?usp=sharing"
+target="_blank"
+class="pdf-btn"
+onclick="downloadPDF()">
+
+<span class="btn-arrow">➜</span>
+📕 Download PDF
+
+</a>
+
+<div class="info">
+
+❤️ Best Study Notes ko support karne ke liye dhanyavaad.
+
+<br><br>
+
+🥰 PDF open karne ke baad Download kar lena nahi to 45 seconds baad page automatically reset ho jayega.
+
+</div>
+
+<div id="pdfStatus"></div>
+
+</div>
+
+</div>
+
+<!-- PART 2 END -->
+<script>
+
+const VIDEO_LINK="https://www.youtube.com/channel/UCRnl1SZxCs3ZdI1QV6KhK3w";
+
+/* HAR VIDEO KE LIYE SIRF IS CODE KO CHANGE KARNA HAI */
+
+const VIDEO_CODE="2345";
+
+const SUPPORT_TIME=35000;
+const WATCH_TIME=900;
+
+let supportInterval;
+let watchInterval;
+
+function startSupportVerification(){
+
+if(!localStorage.getItem(VIDEO_CODE+"_supportStart")){
+
+localStorage.setItem(
+VIDEO_CODE+"_supportStart",
+Date.now()
+);
+
+}
+
+window.open(VIDEO_LINK,"_blank");
+
+checkSupportStatus();
+
+}
+
+function checkSupportStatus(){
+
+if(supportInterval){
+clearInterval(supportInterval);
+}
+
+supportInterval=setInterval(()=>{
+
+let start=parseInt(
+localStorage.getItem(
+VIDEO_CODE+"_supportStart"
+)
+);
+
+if(!start) return;
+
+let elapsed=Date.now()-start;
+
+if(elapsed<10000){
+
+document.getElementById("supportStatus").innerHTML=
+'<div class="verify">⏳ Checking Subscription...</div>';
+
+}
+else if(elapsed<20000){
+
+document.getElementById("supportStatus").innerHTML=
+'<div class="done">✅ Subscription Verified</div><div class="verify">⏳ Checking Like...</div>';
+
+}
+else if(elapsed<35000){
+
+document.getElementById("supportStatus").innerHTML=
+'<div class="done">✅ Subscription Verified</div><div class="done">✅ Like Verified</div><div class="verify">⏳ Checking Comment...</div>';
+
+}
+
+document.getElementById("supportRemaining").innerHTML=
+"⏳ Verification In Progress...";
+
+if(elapsed>=SUPPORT_TIME){
+
+clearInterval(supportInterval);
+
+localStorage.setItem(
+VIDEO_CODE+"_supportDone",
+"yes"
+);
+
+document.getElementById("supportRemaining").innerHTML="";
+
+document.getElementById("supportStatus").innerHTML=
+'<div class="done">✅ Subscription Verified</div><div class="done">✅ Like Verified</div><div class="done">✅ Comment Verified</div><div class="success-box">🎉 Verification Completed</div>';
+
+document.getElementById("step2").classList.remove("locked");
+
+document.getElementById("progressBar").style.width="66%";
+
+}
+
+},1000);
+
+}
+
+function watchVideo(){
+
+if(!localStorage.getItem(VIDEO_CODE+"_watchEndTime")){
+
+localStorage.setItem(
+VIDEO_CODE+"_watchEndTime",
+Date.now()+(WATCH_TIME*1000)
+);
+
+}
+
+localStorage.setItem(
+VIDEO_CODE+"_watchStarted",
+"yes"
+);
+
+window.open(VIDEO_LINK,"_blank");
+
+}
+
+function startWatchTimer(){
+
+if(watchInterval){
+clearInterval(watchInterval);
+}
+
+watchInterval=setInterval(()=>{
+
+let remaining=Math.ceil(
+
+(
+parseInt(
+localStorage.getItem(
+VIDEO_CODE+"_watchEndTime"
+)
+)
+-
+Date.now()
+)/1000
+
+);
+
+if(remaining<0){
+remaining=0;
+}
+
+let minutes=Math.floor(remaining/60);
+let seconds=remaining%60;
+
+if(seconds<10){
+seconds="0"+seconds;
+}
+
+document.getElementById("timer").innerHTML=
+minutes+":"+seconds;
+
+/* PART 3 END */
+if(remaining<=0){
+
+clearInterval(watchInterval);
+
+localStorage.setItem(
+VIDEO_CODE+"_watchDone",
+"yes"
+);
+
+document.getElementById("watchStatus").innerHTML=
+'<div class="success-box">🎉 Watch Verification Completed<br><br>👇 DONE Button Par Click Kare</div>';
+
+document.getElementById("doneBtn").style.display="block";
+
+}
+
+},1000);
+
+}
+
+document.addEventListener("visibilitychange",()=>{
+
+if(
+!localStorage.getItem(
+VIDEO_CODE+"_watchStarted"
+)
+||
+localStorage.getItem(
+VIDEO_CODE+"_watchDone"
+)
+){
+return;
+}
+
+if(document.visibilityState==="visible"){
+
+clearInterval(watchInterval);
+
+document.getElementById("watchStatus").innerHTML=
+'<div class="warning">⏸ Timer Paused - Please Continue Watching The Video</div>';
+
+}
+else{
+
+startWatchTimer();
+
+document.getElementById("watchStatus").innerHTML=
+'<div class="verify">▶ Watch Verification Running</div>';
+
+}
+
+});
+
+function unlockPDF(){
+
+document.getElementById("step3")
+.classList.remove("locked");
+
+document.getElementById("progressBar")
+.style.width="100%";
+
+document.getElementById("doneBtn")
+.style.display="none";
+
+document.getElementById("watchStatus").innerHTML=
+'<div class="success-box">🎉 PDF Unlocked Successfully</div>';
+
+}
+
+function downloadPDF(){
+
+localStorage.setItem(
+VIDEO_CODE+"_resetTime",
+Date.now()+45000
+);
+
+let seconds=45;
+
+document.getElementById("pdfStatus").innerHTML=
+'<div class="verify">⏳ Page Reset In 45 Seconds</div>';
+
+let resetInterval=setInterval(()=>{
+
+seconds--;
+
+document.getElementById("pdfStatus").innerHTML=
+'<div class="verify">⏳ Page Reset In '+seconds+' Seconds</div>';
+
+if(seconds<=0){
+
+clearInterval(resetInterval);
+
+localStorage.removeItem(VIDEO_CODE+"_supportStart");
+localStorage.removeItem(VIDEO_CODE+"_supportDone");
+localStorage.removeItem(VIDEO_CODE+"_watchStarted");
+localStorage.removeItem(VIDEO_CODE+"_watchEndTime");
+localStorage.removeItem(VIDEO_CODE+"_watchDone");
+localStorage.removeItem(VIDEO_CODE+"_resetTime");
+
+location.reload();
+
+}
+
+},1000);
+
+}
+
+function restoreState(){
+
+let resetTime=parseInt(
+localStorage.getItem(
+VIDEO_CODE+"_resetTime"
+)||0
+);
+
+if(resetTime){
+
+if(Date.now()>=resetTime){
+
+localStorage.removeItem(VIDEO_CODE+"_supportStart");
+localStorage.removeItem(VIDEO_CODE+"_supportDone");
+localStorage.removeItem(VIDEO_CODE+"_watchStarted");
+localStorage.removeItem(VIDEO_CODE+"_watchEndTime");
+localStorage.removeItem(VIDEO_CODE+"_watchDone");
+localStorage.removeItem(VIDEO_CODE+"_resetTime");
+
+location.reload();
+
+return;
+
+}
+
+}
+
+if(
+localStorage.getItem(
+VIDEO_CODE+"_supportStart"
+)
+&&
+!localStorage.getItem(
+VIDEO_CODE+"_supportDone"
+)
+){
+checkSupportStatus();
+}
+
+if(
+localStorage.getItem(
+VIDEO_CODE+"_supportDone"
+)
+){
+
+document.getElementById("step2")
+.classList.remove("locked");
+
+document.getElementById("progressBar")
+.style.width="66%";
+
+document.getElementById("supportStatus").innerHTML=
+'<div class="success-box">🎉 Verification Completed</div>';
+
+}
+
+if(
+localStorage.getItem(
+VIDEO_CODE+"_watchEndTime"
+)
+&&
+!localStorage.getItem(
+VIDEO_CODE+"_watchDone"
+)
+){
+
+let remaining=Math.ceil(
+(
+parseInt(
+localStorage.getItem(
+VIDEO_CODE+"_watchEndTime"
+)
+)
+-
+Date.now()
+)/1000
+);
+
+if(remaining<0){
+remaining=0;
+}
+
+let minutes=Math.floor(remaining/60);
+let seconds=remaining%60;
+
+if(seconds<10){
+seconds="0"+seconds;
+}
+
+document.getElementById("timer").innerHTML=
+minutes+":"+seconds;
+
+}
+
+if(
+localStorage.getItem(
+VIDEO_CODE+"_watchDone"
+)
+){
+
+document.getElementById("timer").innerHTML="DONE";
+
+document.getElementById("doneBtn").style.display="block";
+
+document.getElementById("watchStatus").innerHTML=
+'<div class="success-box">🎉 Watch Verification Completed<br><br>👇 DONE Button Par Click Kare</div>';
+
+}
+
+}
+
+window.onload=restoreState;
+
+</script>
+
+</body>
+</html>
